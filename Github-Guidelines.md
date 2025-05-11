@@ -38,13 +38,13 @@ In the following section, we will explain how someone can easily register and st
 
 ---
 
-   [Insert Screenshot Here]
+  ![new fork](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/new-fork.jpg)
 
    You can now select Create Fork.
    A fork of the repository should now appear under your account name. You should also still see the original repository. The picture of the 
    Turing Way repository that has been forked and now appears in the account:
    
-   [Insert Screenshot Here]
+ ![forked repo](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/forked-repo.jpg)
 
 4. **Steps to Create a Branch and Edit Docs**
    - Go to Your Forked Repository.
@@ -54,7 +54,7 @@ In the following section, we will explain how someone can easily register and st
      Type a new branch name (e.g., update-terminology).
      Click "Create branch update-terminology from main“ that appears below. (Now you’re on your new branch!)
      
-     [Insert Screenshot Here]
+   ![new branch](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/new-branch.jpg)
 
    - Make Changes to Documentation
 
@@ -113,10 +113,10 @@ In the following section, we will explain how someone can easily register and st
     Its best to create issues in the upstream repository rather than the fork, so that originators of the repo can see your issue.
 
    - Select Issues 
-    [Insert screenshot here]
+  ![selecting an issue](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/fissue-1.jpg)
 
    - Select New Issue
-     [Insert screenshot here]
+     ![selecting a new issue](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/issue-2.jpg)
 
      From the next step you can select the type of issue based on the topics listed.
 
