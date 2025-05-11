@@ -40,6 +40,7 @@ We are FeAI an initiative of the team behind HIGOE, a digital solutions company 
 New to GitHub? Start here:
 
 [[GitHub Guidelines]]
+[[Useful Links on Github]]
 
 ## Licensing
 
