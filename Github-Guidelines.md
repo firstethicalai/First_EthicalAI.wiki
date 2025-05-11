@@ -120,10 +120,12 @@ In the following section, we will explain how someone can easily register and st
 
      There is so much more to learn about Github and you can delve deeper by learning from some of the references below.
 
-## Useful Link on Github
+## Useful Links on Github
 
-    [Benefits of using Github](https://the-turing-way.netlify.app/collaboration/github-novice/github-novice-motivation)
-    [CHow to write better markdown](https://ghost.org/changelog/markdown/)
-    [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-    [Basic Syntax](https://www.markdownguide.org/basic-syntax/)
-    [Git for collaborative documentation](https://cassgvp.github.io/github-for-collaborative-documentation/)
+   [Benefits of using GitHub](https://the-turing-way.netlify.app/collaboration/github-novice/github-novice-motivation)  
+[How to write better markdown](https://ghost.org/changelog/markdown/)  
+[Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
+[Basic Syntax](https://www.markdownguide.org/basic-syntax/)  
+[Git for collaborative documentation](https://cassgvp.github.io/github-for-collaborative-documentation/)
+
+
