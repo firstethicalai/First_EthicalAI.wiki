@@ -41,7 +41,7 @@ In the following section, we will explain how someone can easily register and st
    
    [Insert Screenshot Here]
 
-4. ** Steps to Create a Branch and Edit Docs s**
+4. **Steps to Create a Branch and Edit Docs**
    - Go to Your Forked Repository.
      Navigate to your fork: https://github.com/<your-username>/<repo-name>
    - Create a New Branch
@@ -58,12 +58,12 @@ In the following section, we will explain how someone can easily register and st
      Click the pencil (✏️) icon (top-right of the file).
      Make your changes in the web editor.
      Preview: Use the "Preview" tab to check formatting (for Markdown).
-   - d) Commit Changes to Your Branch
+   - Commit Changes to Your Branch
      At the bottom of the editor:
      Commit message: Describe your changes (e.g., "Fix typo in installation guide").
      Ensure the dropdown says "Commit directly to your-branch-name".
      Click Commit changes.
-  - e) Open a Pull Request (PR)
+  -  Open a Pull Request (PR)
      Select Code on and GitHub may show a yellow banner: "Compare & pull request"—click it. 
      (If not:)
      Go to the "Pull requests" tab in the original repo (not your fork).
@@ -81,3 +81,49 @@ In the following section, we will explain how someone can easily register and st
      @all-contributors please add <username> for <contributions>
      e.g @all-contributors please add @MonsoonEspana for creation, ideas and edit
 
+| Action                      | Bot Command Example                             | Auto-Recognized As |
+|-----------------------------|-------------------------------------------------|-------------------|
+| Create or edit content      | `@all-contributors please add @user for doc`    | 📖 doc           |
+| Review contributions        | `@all-contributors please add @user for review` | 👀 review        |
+| Propose or suggest ideas    | `@all-contributors please add @user for ideas`  | 💡 ideas         |
+
+     Key Notes for Web-Only Workflow
+
+     Branch Safety: Your main branch stays untouched. All edits are in your new branch.
+
+     Syncing Your Fork: If the original repo updates, sync your fork’s main branch:
+
+     Go to your fork’s "Code" tab.
+
+     Click Sync Fork
+     [Insert Screenshot Here]
+     More Edits?: Just repeat Steps c and d in the same branch—the PR will update automatically.
+
+## Creating Issues
+
+    One important feature on Github is Issues which are the main tool for communication on Github. Collaborators often open issues to indicate 
+    the lack of a feature a problem or give some ideas related to the project. Issues can be assigned to a certain person, and they are often 
+    the base for a pull request.
+
+    Its best to create issues in the upstream repository rather than the fork, so that originators of the repo can see your issue.
+
+   - Select Issues 
+    [Insert screenshot here]
+
+   - Select New Issue
+     [Insert screenshot here]
+
+     From the next step you can select the type of issue based on the topics listed.
+
+     Its good to add a label for an issue or Pull Requests and these can be added by clicking on the settings symbol next to the Labels 
+     heading.
+
+     There is so much more to learn about Github and you can delve deeper by learning from some of the references below.
+
+## Useful Link on Github
+
+    [Benefits of using Github](https://the-turing-way.netlify.app/collaboration/github-novice/github-novice-motivation)
+    [CHow to write better markdown](https://ghost.org/changelog/markdown/)
+    [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+    [Basic Syntax](https://www.markdownguide.org/basic-syntax/)
+    [Git for collaborative documentation](https://cassgvp.github.io/github-for-collaborative-documentation/)
