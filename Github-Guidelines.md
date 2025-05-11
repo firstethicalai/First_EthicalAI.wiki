@@ -31,7 +31,13 @@ In the following section, we will explain how someone can easily register and st
 
    Select Fork and then select  + Create a New Fork, Our example shows us forking the Turing Way.
 
-   [Insert Screenshot Here]
+   ---
+
+<p align="center">
+  <img src="https://github.com/firstethicalai/First_EthicalAI/blob/main/assets/fork-newfork.jpg?raw=true" alt="Project Banner" width="100%">
+</p>
+
+---
 
    [Insert Screenshot Here]
 
