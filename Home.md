@@ -39,9 +39,6 @@ We are FeAI an initiative of the team behind HIGOE, a digital solutions company 
 
 New to GitHub? Start here:
 [[GitHub Guidelines]]
-[[First Steps on GitHub]]
-[[Creating issues]]
-[Useful links on Github]]
  
 - [Useful links for Github](https://github.com/firstethicalai/First_EthicalAI/wiki/useful-links-on-github)  
 
