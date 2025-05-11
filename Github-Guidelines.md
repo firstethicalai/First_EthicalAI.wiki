@@ -72,13 +72,9 @@ In the following section, we will explain how someone can easily register and st
      Select Code on and GitHub may show a yellow banner: "Compare & pull request"—click it. 
      (If not:)
      Go to the "Pull requests" tab in the original repo (not your fork).
-
      Click "New pull request".
-
      Set: Base repository: original-owner/repo-name → main, Head repository: your-username/repo-name → your-branch-name
-
      Click "Create pull request”.
-
      Add a title/description explaining your changes (e.g., "Fixes #123" if addressing an issue).
 
      To add yourself or someone else as a contributor, comment on the relevant Issue or Pull Request with the following:
@@ -113,7 +109,7 @@ In the following section, we will explain how someone can easily register and st
     Its best to create issues in the upstream repository rather than the fork, so that originators of the repo can see your issue.
 
    - Select Issues 
-  ![selecting an issue](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/fissue-1.jpg)
+     ![selecting an issue](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/issue-1.jpg)
 
    - Select New Issue
      ![selecting a new issue](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/issue-2.jpg)
@@ -127,7 +123,7 @@ In the following section, we will explain how someone can easily register and st
 
 ## Useful Links on Github
 
-   [Benefits of using GitHub](https://the-turing-way.netlify.app/collaboration/github-novice/github-novice-motivation)  
+[Benefits of using GitHub](https://the-turing-way.netlify.app/collaboration/github-novice/github-novice-motivation)  
 [How to write better markdown](https://ghost.org/changelog/markdown/)  
 [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
 [Basic Syntax](https://www.markdownguide.org/basic-syntax/)  
