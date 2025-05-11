@@ -68,7 +68,7 @@ In the following section, we will explain how someone can easily register and st
      Commit message: Describe your changes (e.g., "Fix typo in installation guide").
      Ensure the dropdown says "Commit directly to your-branch-name".
      Click Commit changes.
-  -  Open a Pull Request (PR)
+   - Open a Pull Request (PR)
      Select Code on and GitHub may show a yellow banner: "Compare & pull request"—click it. 
      (If not:)
      Go to the "Pull requests" tab in the original repo (not your fork).
@@ -88,16 +88,14 @@ In the following section, we will explain how someone can easily register and st
 | Review contributions        | `@all-contributors please add @user for review` | 👀 review        |
 | Propose or suggest ideas    | `@all-contributors please add @user for ideas`  | 💡 ideas         |
 
-     Key Notes for Web-Only Workflow
+    - Key Notes for Web-Only Workflow
 
      Branch Safety: Your main branch stays untouched. All edits are in your new branch.
-
      Syncing Your Fork: If the original repo updates, sync your fork’s main branch:
-
      Go to your fork’s "Code" tab.
 
      Click Sync Fork
-     [Insert Screenshot Here]
+      ![selecting an issue](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/sync-fork.jpg)
      More Edits?: Just repeat Steps c and d in the same branch—the PR will update automatically.
 
 ## Creating Issues
