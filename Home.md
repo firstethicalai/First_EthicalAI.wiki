@@ -38,10 +38,8 @@ We are FeAI an initiative of the team behind HIGOE, a digital solutions company 
 ## Useful Resources
 
 New to GitHub? Start here:
-[[GitHub Guidelines]]
- 
-- [Useful links for Github](https://github.com/firstethicalai/First_EthicalAI/wiki/useful-links-on-github)  
 
+[[GitHub Guidelines]]
 
 ## Licensing
 
