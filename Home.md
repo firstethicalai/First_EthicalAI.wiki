@@ -53,3 +53,4 @@ This project is licensed under the MIT License - see the LICENSE.md file for det
 ## Contact
 
 - **Reach Out:** Contact the team at info@firstethicalai.org for questions, feedback, or ideas.
+- **Join our Slack Channel:** Join Slack 
