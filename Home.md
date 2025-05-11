@@ -35,6 +35,14 @@ We are FeAI an initiative of the team behind HIGOE, a digital solutions company 
 - **Guidelines:** [Contribution Guidelines](CONTRIBUTING.md) for contributors.
 - **Code of Conduct:** [Code of Conduct](CODE_OF_CONDUCT.md) ensures a respectful project environment.
 
+## Useful Resources
+
+New to GitHub? Start here:
+- [Introduction to GitHub](https://github.com/firstethicalai/First_EthicalAI/wiki/Getting-Started)  
+- [How to Forking a Repository](https://github.com/firstethicalai/First_EthicalAI/wiki/Forking-and-Cloning)  
+- [Setting Up Your First Contribution](https://github.com/firstethicalai/First_EthicalAI/wiki/Contributions)  
+
+
 ## Licensing
 
 This project is licensed under the MIT License - see the LICENSE.md file for details.
