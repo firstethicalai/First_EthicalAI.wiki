@@ -1,2 +1,2 @@
 ## 📢 Community  
-- [Join Our Slack](https://firstethicalai.slack.com)
+- [Join Our Slack Channel Now!](https://firstethicalai.slack.com)
