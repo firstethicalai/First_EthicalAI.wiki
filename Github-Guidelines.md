@@ -33,9 +33,8 @@ In the following section, we will explain how someone can easily register and st
 
    ---
 
-<p align="center">
-  <img src="https://github.com/firstethicalai/First_EthicalAI/blob/main/assets/fork-newfork.jpg?raw=true" alt="Project Banner" width="100%">
-</p>
+![Adding a new fork](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/fork-newfork.jpg)
+
 
 ---
 
