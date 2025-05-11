@@ -102,16 +102,15 @@ If the original repo updates, sync your fork’s `main` branch:
 
 ## Creating Issues
 
-    One important feature on Github is Issues which are the main tool for communication on Github. Collaborators often open issues to indicate 
-    the lack of a feature a problem or give some ideas related to the project. Issues can be assigned to a certain person, and they are often 
-    the base for a pull request.
+One important feature on Github is Issues which are the main tool for communication on Github. Collaborators often open issues to indicate 
+the lack of a feature a problem or give some ideas related to the project. Issues can be assigned to a certain person, and they are often 
+the base for a pull request.
+Its best to create issues in the upstream repository rather than the fork, so that originators of the repo can see your issue.
 
-    Its best to create issues in the upstream repository rather than the fork, so that originators of the repo can see your issue.
-
-   - Select Issues 
+- Select Issues 
      ![selecting an issue](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/issue-1.jpg)
 
-   - Select New Issue
+- Select New Issue
      ![selecting a new issue](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/issue-2.jpg)
 
      From the next step you can select the type of issue based on the topics listed.
