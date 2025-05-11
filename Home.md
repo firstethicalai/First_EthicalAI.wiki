@@ -38,9 +38,9 @@ We are FeAI an initiative of the team behind HIGOE, a digital solutions company 
 ## Useful Resources
 
 New to GitHub? Start here:
-- [Introduction to GitHub](https://github.com/firstethicalai/First_EthicalAI/wiki/Getting-Started)  
-- [How to Forking a Repository](https://github.com/firstethicalai/First_EthicalAI/wiki/Forking-and-Cloning)  
-- [Setting Up Your First Contribution](https://github.com/firstethicalai/First_EthicalAI/wiki/Contributions)  
+- [First Steps on Github](https://github.com/firstethicalai/First_EthicalAI/wiki/first-steps-on-github)  
+- [Creating issues](https://github.com/firstethicalai/First_EthicalAI/wiki/creating-issues)  
+- [Useful links for Github](https://github.com/firstethicalai/First_EthicalAI/wiki/useful-links-on-github)  
 
 
 ## Licensing
