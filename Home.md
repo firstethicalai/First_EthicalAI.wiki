@@ -27,7 +27,7 @@ We are FeAI an initiative of the team behind HIGOE, a digital solutions company 
 
 ## The Team
 
-- **Members:** FeAI is lead by M Ahmed PhD (info@firstethicalai.org) and supported by other colleagues within the FeAI team.
+- **Members:** FeAI is lead by a team that is passionate about responsible and ethical AI and supported by a growing community.
 - **Roles & Responsibilities:** The teams roles, responsibilities and their ways of working will be defined later as the project grows.
 
 ## Contributing
