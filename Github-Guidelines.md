@@ -31,12 +31,8 @@ In the following section, we will explain how someone can easily register and st
 
    Select Fork and then select  + Create a New Fork, Our example shows us forking the Turing Way.
 
-   ---
+  ![Adding a new fork](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/fork-newfork.jpg)
 
-![Adding a new fork](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/fork-newfork.jpg)
-
-
----
 
   ![new fork](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/new-fork.jpg)
 
@@ -88,15 +84,21 @@ In the following section, we will explain how someone can easily register and st
 | Review contributions        | `@all-contributors please add @user for review` | 👀 review        |
 | Propose or suggest ideas    | `@all-contributors please add @user for ideas`  | 💡 ideas         |
 
-    - Key Notes for Web-Only Workflow
 
-     Branch Safety: Your main branch stays untouched. All edits are in your new branch.
-     Syncing Your Fork: If the original repo updates, sync your fork’s main branch:
-     Go to your fork’s "Code" tab.
+1. **Key notes for web only workflow**  
 
-     Click Sync Fork
-      ![selecting an issue](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/sync-fork.jpg)
-     More Edits?: Just repeat Steps c and d in the same branch—the PR will update automatically.
+**Branch Safety:**  
+Your `main` branch stays untouched. All edits are in your new branch.  
+
+**Syncing Your Fork:**  
+If the original repo updates, sync your fork’s `main` branch:  
+- Go to your fork’s **Code** tab.  
+- Click **Sync Fork**.  
+
+
+      ![sync fork](https://raw.githubusercontent.com/firstethicalai/First_EthicalAI/main/assets/sync-fork.jpg)
+    
+ More Edits?: Just repeat Steps c and d in the same branch—the PR will update automatically.
 
 ## Creating Issues
 
